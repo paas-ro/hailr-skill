@@ -39,6 +39,8 @@ Count in delivered messages, as the app does: a contact form submitted successfu
 6. A fixed or light message opens with a greeting such as "Hi {website_name}," and is short: about 80 to 150 words, one clear request.
 7. launch_campaign asks the person to approve the launch (below). A draft launches only with a strategy made from its current goal: after changing the goal, the language or the offer, run generate_strategy again.
 
+Every campaign writes for one of the account's companies; get_account lists them. Unsubscribes are kept per company.
+
 ## Actions the person approves on hailr.ai
 
 Launching a campaign (launch_campaign), resuming one (resume_campaign), sending a reply to a lead (send_lead_reply), deleting a campaign (delete_campaign) and changing the message, the subject, the sender name or phone or the message test of a campaign that is not a draft (update_campaign) need the person's approval on hailr.ai. These tools only ask: each answers with a summary of what will happen and a link, and the page shows the person the whole text. On a campaign that is not a draft, update_campaign saves the speed and the search limit at once.
